@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html portfolio</title>
+    <meta name="description" content="A simple HTML portfolio page">
+    <meta name="author" content="Bassey">
+</head>
+<body>
+    <form action="/submit" method="post">
+  <label for="username">Username:</label>
+  <input type="text" id="username" name="username" required>
+
+  <label for="password">Password:</label>
+  <input type="password" id="password" name="password" required>
+
+  <label for="bio">Bio:</label>
+  <textarea id="bio" name="bio" rows="4" cols="30"></textarea>
+
+  <label for="gender">Gender:</label>
+  <select id="gender" name="gender">
+    <option value="male">Male</option>
+    <option value="female">Female</option>
+    <option value="other">Other</option>
+  </select>
+
+  <label>
+    <input type="checkbox" name="subscribe"> Subscribe to newsletter
+  </label>
+
+  <button type="submit">Submit</button>
+</form>
+
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Age</th>
+      <th>Country</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Ada</td>
+      <td>28</td>
+      <td>Nigeria</td>
+    </tr>
+    <tr>
+      <td>Liam</td>
+      <td>35</td>
+      <td>USA</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <th>Year</th>
+      <th>Institution</th>
+      <th>Course</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2022</td>
+      <td>BYU-Idaho</td>
+      <td>Web Development</td>
+    </tr>
+  </tbody>
+</table>
+
+
+
+</body>
+<footer>
+  <p>&copy; 2023 Bassey. All rights reserved.</p>
+</footer>
+</html>
